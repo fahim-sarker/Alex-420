@@ -36,4 +36,4 @@ export default [
       'react/prop-types': 'off', // Disable react/prop-types rule
     },
   },
-]
+];
